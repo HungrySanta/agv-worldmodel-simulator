@@ -1,0 +1,2436 @@
+{
+ "run": "results\\whr_agv2",
+ "split": "test",
+ "horizon": 30,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "policies": [
+  "random",
+  "greedy",
+  "yield",
+  "detour"
+ ],
+ "metrics": [
+  "ego_trips",
+  "ego_blocked",
+  "agv_waits",
+  "agv_trips"
+ ],
+ "by_seed": {
+  "0": {
+   "agent": {
+    "sec": 8.490111900027841,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.04,
+       "wm": 0.04,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.612,
+       "wm": 6.592,
+       "bias": -0.02,
+       "mae": 0.036,
+       "corr": 0.9938484607801958
+      },
+      "agv_waits": {
+       "real": 0.5,
+       "wm": 0.52,
+       "bias": 0.02,
+       "mae": 0.1,
+       "corr": 0.9473615740009442
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.428,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9981074972466778
+      },
+      "state_agree": 0.9738666666666665
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.02,
+       "wm": 2.028,
+       "bias": 0.008,
+       "mae": 0.008,
+       "corr": 0.996013713415219
+      },
+      "ego_blocked": {
+       "real": 0.5,
+       "wm": 0.46,
+       "bias": -0.04,
+       "mae": 0.144,
+       "corr": 0.8763433537019646
+      },
+      "agv_waits": {
+       "real": 0.556,
+       "wm": 0.58,
+       "bias": 0.024,
+       "mae": 0.256,
+       "corr": 0.8207833330796274
+      },
+      "agv_trips": {
+       "real": 1.404,
+       "wm": 1.428,
+       "bias": 0.024,
+       "mae": 0.024,
+       "corr": 0.9808936943620754
+      },
+      "state_agree": 0.9336
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.892,
+       "wm": 1.888,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9982981720792775
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.572,
+       "wm": 1.688,
+       "bias": 0.116,
+       "mae": 0.116,
+       "corr": 0.978453277951995
+      },
+      "agv_trips": {
+       "real": 1.388,
+       "wm": 1.392,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9981656521245676
+      },
+      "state_agree": 0.9712000000000001
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.016,
+       "wm": 2.02,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9980131737782388
+      },
+      "ego_blocked": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.236,
+       "wm": 0.28,
+       "bias": 0.044,
+       "mae": 0.156,
+       "corr": 0.6753005233661006
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.496,
+       "bias": 0.024,
+       "mae": 0.024,
+       "corr": 0.9808128037261117
+      },
+      "state_agree": 0.9565333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 796
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9890243902439024,
+      "pairwise_pairs": 820
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.9205776173285198,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.9652173913043478,
+      "pairwise_pairs": 115
+     }
+    }
+   },
+   "agent_true_others": {
+    "sec": 9.717422899906524,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.04,
+       "wm": 0.04,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.612,
+       "wm": 6.612,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.5,
+       "wm": 0.5,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.432,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.02,
+       "wm": 2.02,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.5,
+       "wm": 0.5,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.556,
+       "wm": 0.556,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "agv_trips": {
+       "real": 1.404,
+       "wm": 1.404,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.892,
+       "wm": 1.892,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.572,
+       "wm": 1.572,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.388,
+       "wm": 1.388,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.016,
+       "wm": 2.016,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "ego_blocked": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.236,
+       "wm": 0.236,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.472,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 796
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 820
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 115
+     }
+    }
+   },
+   "agent_true_ego": {
+    "sec": 9.852475499967113,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.04,
+       "wm": 0.04,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.612,
+       "wm": 6.608,
+       "bias": -0.004,
+       "mae": 0.028,
+       "corr": 0.9968114930934392
+      },
+      "agv_waits": {
+       "real": 0.5,
+       "wm": 0.508,
+       "bias": 0.008,
+       "mae": 0.096,
+       "corr": 0.9472542762584992
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.432,
+       "bias": 0.0,
+       "mae": 0.016,
+       "corr": 0.9884840765531916
+      },
+      "state_agree": 0.9754666666666667
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.02,
+       "wm": 2.02,
+       "bias": 0.0,
+       "mae": 0.008,
+       "corr": 0.9960459940647998
+      },
+      "ego_blocked": {
+       "real": 0.5,
+       "wm": 0.5,
+       "bias": 0.0,
+       "mae": 0.136,
+       "corr": 0.9202340587430347
+      },
+      "agv_waits": {
+       "real": 0.556,
+       "wm": 0.56,
+       "bias": 0.004,
+       "mae": 0.204,
+       "corr": 0.8682920094011402
+      },
+      "agv_trips": {
+       "real": 1.404,
+       "wm": 1.42,
+       "bias": 0.016,
+       "mae": 0.024,
+       "corr": 0.9844757494582175
+      },
+      "state_agree": 0.9382666666666667
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.892,
+       "wm": 1.892,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.572,
+       "wm": 1.64,
+       "bias": 0.068,
+       "mae": 0.068,
+       "corr": 0.9981263684925832
+      },
+      "agv_trips": {
+       "real": 1.388,
+       "wm": 1.392,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9981656521245676
+      },
+      "state_agree": 0.9722666666666666
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.016,
+       "wm": 2.016,
+       "bias": 0.0,
+       "mae": 0.008,
+       "corr": 0.9959989757377888
+      },
+      "ego_blocked": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.236,
+       "wm": 0.268,
+       "bias": 0.032,
+       "mae": 0.152,
+       "corr": 0.6468373103131565
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.488,
+       "bias": 0.016,
+       "mae": 0.024,
+       "corr": 0.9844015833668299
+      },
+      "state_agree": 0.9566666666666668
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9974874371859297,
+      "pairwise_pairs": 796
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9951219512195122,
+      "pairwise_pairs": 820
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.9494584837545126,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.9652173913043478,
+      "pairwise_pairs": 115
+     }
+    }
+   }
+  },
+  "1": {
+   "agent": {
+    "sec": 8.315075100050308,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.056,
+       "wm": 0.056,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.78,
+       "wm": 6.76,
+       "bias": -0.02,
+       "mae": 0.068,
+       "corr": 0.9923964061437868
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.64,
+       "bias": 0.076,
+       "mae": 0.156,
+       "corr": 0.886863229641332
+      },
+      "agv_trips": {
+       "real": 1.42,
+       "wm": 1.456,
+       "bias": 0.036,
+       "mae": 0.06,
+       "corr": 0.9412169933934559
+      },
+      "state_agree": 0.9549333333333334
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 1.992,
+       "wm": 1.972,
+       "bias": -0.02,
+       "mae": 0.028,
+       "corr": 0.989206839215791
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 0.84,
+       "bias": 0.132,
+       "mae": 0.476,
+       "corr": 0.6519887557375584
+      },
+      "agv_waits": {
+       "real": 0.508,
+       "wm": 0.832,
+       "bias": 0.324,
+       "mae": 0.46,
+       "corr": 0.6105174545136537
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.448,
+       "bias": 0.048,
+       "mae": 0.08,
+       "corr": 0.9141604640116918
+      },
+      "state_agree": 0.9121333333333334
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.864,
+       "wm": 1.86,
+       "bias": -0.004,
+       "mae": 0.028,
+       "corr": 0.9902434789527957
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.02,
+       "bias": 0.02,
+       "mae": 0.02,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.496,
+       "wm": 1.624,
+       "bias": 0.128,
+       "mae": 0.52,
+       "corr": 0.8685803096729551
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.424,
+       "bias": 0.024,
+       "mae": 0.056,
+       "corr": 0.9476356050030504
+      },
+      "state_agree": 0.9453333333333334
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 1.972,
+       "wm": 1.968,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9984268178183143
+      },
+      "ego_blocked": {
+       "real": 0.04,
+       "wm": 0.072,
+       "bias": 0.032,
+       "mae": 0.04,
+       "corr": 0.7419771668520774
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.352,
+       "bias": 0.084,
+       "mae": 0.164,
+       "corr": 0.6775350150076077
+      },
+      "agv_trips": {
+       "real": 1.436,
+       "wm": 1.464,
+       "bias": 0.028,
+       "mae": 0.036,
+       "corr": 0.9696095430905678
+      },
+      "state_agree": 0.9428
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9789081885856079,
+      "pairwise_pairs": 806
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9724220623501199,
+      "pairwise_pairs": 834
+     },
+     "agv_waits": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8736462093862816,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.9253731343283582,
+      "pairwise_pairs": 67
+     }
+    }
+   },
+   "agent_true_others": {
+    "sec": 9.893182399915531,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.056,
+       "wm": 0.056,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.78,
+       "wm": 6.78,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.564,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.42,
+       "wm": 1.42,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 1.992,
+       "wm": 1.996,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.998392172998873
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 0.652,
+       "bias": -0.056,
+       "mae": 0.056,
+       "corr": 0.969754785442
+      },
+      "agv_waits": {
+       "real": 0.508,
+       "wm": 0.532,
+       "bias": 0.024,
+       "mae": 0.024,
+       "corr": 0.9913954423880283
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.4,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9962666666666666
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.864,
+       "wm": 1.864,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.004,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.496,
+       "wm": 1.496,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.4,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9993333333333334
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 1.972,
+       "wm": 1.972,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.04,
+       "wm": 0.036,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9951933263524335
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.268,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.436,
+       "wm": 1.436,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "state_agree": 0.9992000000000001
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 806
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9964028776978417,
+      "pairwise_pairs": 834
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 67
+     }
+    }
+   },
+   "agent_true_ego": {
+    "sec": 9.927651099977084,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.056,
+       "wm": 0.056,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.78,
+       "wm": 6.78,
+       "bias": 0.0,
+       "mae": 0.072,
+       "corr": 0.9882517972096595
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.624,
+       "bias": 0.06,
+       "mae": 0.148,
+       "corr": 0.8407163993469196
+      },
+      "agv_trips": {
+       "real": 1.42,
+       "wm": 1.432,
+       "bias": 0.012,
+       "mae": 0.036,
+       "corr": 0.9781638565568591
+      },
+      "state_agree": 0.9545333333333333
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 1.992,
+       "wm": 1.984,
+       "bias": -0.008,
+       "mae": 0.008,
+       "corr": 0.9968147890234688
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 0.792,
+       "bias": 0.084,
+       "mae": 0.228,
+       "corr": 0.8759198979915543
+      },
+      "agv_waits": {
+       "real": 0.508,
+       "wm": 0.668,
+       "bias": 0.16,
+       "mae": 0.256,
+       "corr": 0.8698044037913479
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.42,
+       "bias": 0.02,
+       "mae": 0.052,
+       "corr": 0.9660185205527411
+      },
+      "state_agree": 0.9188
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.864,
+       "wm": 1.856,
+       "bias": -0.008,
+       "mae": 0.024,
+       "corr": 0.9916733063821357
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.496,
+       "wm": 1.648,
+       "bias": 0.152,
+       "mae": 0.424,
+       "corr": 0.8982346949563802
+      },
+      "agv_trips": {
+       "real": 1.4,
+       "wm": 1.404,
+       "bias": 0.004,
+       "mae": 0.036,
+       "corr": 0.974353051565068
+      },
+      "state_agree": 0.9490666666666666
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 1.972,
+       "wm": 1.976,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9984320274175311
+      },
+      "ego_blocked": {
+       "real": 0.04,
+       "wm": 0.044,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9845661395946467
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.34,
+       "bias": 0.072,
+       "mae": 0.128,
+       "corr": 0.7754381078915943
+      },
+      "agv_trips": {
+       "real": 1.436,
+       "wm": 1.452,
+       "bias": 0.016,
+       "mae": 0.024,
+       "corr": 0.9835274652189739
+      },
+      "state_agree": 0.9465333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9900744416873449,
+      "pairwise_pairs": 806
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.986810551558753,
+      "pairwise_pairs": 834
+     },
+     "agv_waits": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8880866425992779,
+      "pairwise_pairs": 277
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.8507462686567164,
+      "pairwise_pairs": 67
+     }
+    }
+   }
+  },
+  "2": {
+   "agent": {
+    "sec": 8.168777699931525,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.072,
+       "wm": 0.072,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.56,
+       "wm": 6.532,
+       "bias": -0.028,
+       "mae": 0.052,
+       "corr": 0.9972987723364355
+      },
+      "agv_waits": {
+       "real": 0.4,
+       "wm": 0.488,
+       "bias": 0.088,
+       "mae": 0.216,
+       "corr": 0.8680699952474773
+      },
+      "agv_trips": {
+       "real": 1.452,
+       "wm": 1.46,
+       "bias": 0.008,
+       "mae": 0.056,
+       "corr": 0.9815560795407541
+      },
+      "state_agree": 0.9402666666666667
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.144,
+       "wm": 2.112,
+       "bias": -0.032,
+       "mae": 0.048,
+       "corr": 0.9865998667560103
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 1.012,
+       "bias": 0.304,
+       "mae": 0.408,
+       "corr": 0.8344124329678692
+      },
+      "agv_waits": {
+       "real": 0.52,
+       "wm": 0.816,
+       "bias": 0.296,
+       "mae": 0.44,
+       "corr": 0.8013722941570037
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.456,
+       "bias": 0.024,
+       "mae": 0.064,
+       "corr": 0.9701991623933056
+      },
+      "state_agree": 0.8987999999999999
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.012,
+       "wm": 1.988,
+       "bias": -0.024,
+       "mae": 0.048,
+       "corr": 0.9858312677416025
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.14,
+       "bias": 0.14,
+       "mae": 0.14,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.584,
+       "wm": 1.816,
+       "bias": 0.232,
+       "mae": 0.608,
+       "corr": 0.8799252432757416
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.408,
+       "bias": -0.016,
+       "mae": 0.072,
+       "corr": 0.9680777397103594
+      },
+      "state_agree": 0.9256
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.124,
+       "wm": 2.108,
+       "bias": -0.016,
+       "mae": 0.024,
+       "corr": 0.9928768238153027
+      },
+      "ego_blocked": {
+       "real": 0.096,
+       "wm": 0.236,
+       "bias": 0.14,
+       "mae": 0.156,
+       "corr": 0.4663666312876109
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.428,
+       "bias": 0.16,
+       "mae": 0.216,
+       "corr": 0.6848915659897075
+      },
+      "agv_trips": {
+       "real": 1.484,
+       "wm": 1.496,
+       "bias": 0.012,
+       "mae": 0.044,
+       "corr": 0.9782635969161319
+      },
+      "state_agree": 0.9277333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9791154791154791,
+      "pairwise_pairs": 814
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.984759671746776,
+      "pairwise_pairs": 853
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8455882352941176,
+      "pairwise_pairs": 272
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.7912087912087912,
+      "pairwise_pairs": 91
+     }
+    }
+   },
+   "agent_true_others": {
+    "sec": 9.966039600083604,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.072,
+       "wm": 0.072,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.56,
+       "wm": 6.556,
+       "bias": -0.004,
+       "mae": 0.012,
+       "corr": 0.9992826765686351
+      },
+      "agv_waits": {
+       "real": 0.4,
+       "wm": 0.4,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.452,
+       "wm": 1.452,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "state_agree": 0.996
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.144,
+       "wm": 2.148,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.998852281523025
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 0.684,
+       "bias": -0.024,
+       "mae": 0.04,
+       "corr": 0.9871584265946398
+      },
+      "agv_waits": {
+       "real": 0.52,
+       "wm": 0.556,
+       "bias": 0.036,
+       "mae": 0.036,
+       "corr": 0.9514659707457281
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.428,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9987202654609438
+      },
+      "state_agree": 0.9869333333333334
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.012,
+       "wm": 2.012,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.004,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.584,
+       "wm": 1.584,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.424,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9998666666666667
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.124,
+       "wm": 2.124,
+       "bias": 0.0,
+       "mae": 0.008,
+       "corr": 0.9976028152537659
+      },
+      "ego_blocked": {
+       "real": 0.096,
+       "wm": 0.104,
+       "bias": 0.008,
+       "mae": 0.024,
+       "corr": 0.8985626178171107
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.268,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.484,
+       "wm": 1.484,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "state_agree": 0.9961333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.995085995085995,
+      "pairwise_pairs": 814
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9976553341148886,
+      "pairwise_pairs": 853
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.9963235294117647,
+      "pairwise_pairs": 272
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 91
+     }
+    }
+   },
+   "agent_true_ego": {
+    "sec": 9.860537200002,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.072,
+       "wm": 0.072,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 6.56,
+       "wm": 6.532,
+       "bias": -0.028,
+       "mae": 0.028,
+       "corr": 0.9987356880847006
+      },
+      "agv_waits": {
+       "real": 0.4,
+       "wm": 0.448,
+       "bias": 0.048,
+       "mae": 0.176,
+       "corr": 0.8889661601496799
+      },
+      "agv_trips": {
+       "real": 1.452,
+       "wm": 1.48,
+       "bias": 0.028,
+       "mae": 0.06,
+       "corr": 0.978577100453188
+      },
+      "state_agree": 0.9451999999999999
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.144,
+       "wm": 2.124,
+       "bias": -0.02,
+       "mae": 0.02,
+       "corr": 0.9944754989975182
+      },
+      "ego_blocked": {
+       "real": 0.708,
+       "wm": 0.872,
+       "bias": 0.164,
+       "mae": 0.244,
+       "corr": 0.8823967271805108
+      },
+      "agv_waits": {
+       "real": 0.52,
+       "wm": 0.828,
+       "bias": 0.308,
+       "mae": 0.42,
+       "corr": 0.8105467862645654
+      },
+      "agv_trips": {
+       "real": 1.432,
+       "wm": 1.44,
+       "bias": 0.008,
+       "mae": 0.048,
+       "corr": 0.9798073522783596
+      },
+      "state_agree": 0.9141333333333334
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.012,
+       "wm": 2.024,
+       "bias": 0.012,
+       "mae": 0.052,
+       "corr": 0.9866727865963707
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.584,
+       "wm": 1.496,
+       "bias": -0.088,
+       "mae": 0.552,
+       "corr": 0.9063926172629019
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.404,
+       "bias": -0.02,
+       "mae": 0.06,
+       "corr": 0.9738800283824186
+      },
+      "state_agree": 0.9228
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.124,
+       "wm": 2.12,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9988090863440615
+      },
+      "ego_blocked": {
+       "real": 0.096,
+       "wm": 0.096,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.268,
+       "wm": 0.32,
+       "bias": 0.052,
+       "mae": 0.14,
+       "corr": 0.8118693094198455
+      },
+      "agv_trips": {
+       "real": 1.484,
+       "wm": 1.476,
+       "bias": -0.008,
+       "mae": 0.024,
+       "corr": 0.9895188082508954
+      },
+      "state_agree": 0.9425333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9742014742014742,
+      "pairwise_pairs": 814
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9917936694021102,
+      "pairwise_pairs": 853
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8308823529411765,
+      "pairwise_pairs": 272
+     },
+     "agv_trips": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "detour",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.7252747252747253,
+      "pairwise_pairs": 91
+     }
+    }
+   }
+  },
+  "3": {
+   "agent": {
+    "sec": 8.276561999926344,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.576,
+       "wm": 6.612,
+       "bias": 0.036,
+       "mae": 0.068,
+       "corr": 0.992973413378205
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.656,
+       "bias": 0.092,
+       "mae": 0.204,
+       "corr": 0.9102509582279513
+      },
+      "agv_trips": {
+       "real": 1.392,
+       "wm": 1.42,
+       "bias": 0.028,
+       "mae": 0.06,
+       "corr": 0.9516723851078857
+      },
+      "state_agree": 0.9333333333333332
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.116,
+       "wm": 2.104,
+       "bias": -0.012,
+       "mae": 0.012,
+       "corr": 0.9957557426277632
+      },
+      "ego_blocked": {
+       "real": 0.56,
+       "wm": 0.564,
+       "bias": 0.004,
+       "mae": 0.212,
+       "corr": 0.776321896341999
+      },
+      "agv_waits": {
+       "real": 0.532,
+       "wm": 0.712,
+       "bias": 0.18,
+       "mae": 0.364,
+       "corr": 0.6629737335271032
+      },
+      "agv_trips": {
+       "real": 1.324,
+       "wm": 1.388,
+       "bias": 0.064,
+       "mae": 0.088,
+       "corr": 0.9092123373219251
+      },
+      "state_agree": 0.9132
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.956,
+       "wm": 1.944,
+       "bias": -0.012,
+       "mae": 0.012,
+       "corr": 0.9926125226822071
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.024,
+       "bias": 0.024,
+       "mae": 0.024,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.24,
+       "wm": 1.58,
+       "bias": 0.34,
+       "mae": 0.364,
+       "corr": 0.8990070691570147
+      },
+      "agv_trips": {
+       "real": 1.356,
+       "wm": 1.376,
+       "bias": 0.02,
+       "mae": 0.06,
+       "corr": 0.9424340850711331
+      },
+      "state_agree": 0.9494666666666667
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.08,
+       "wm": 2.076,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9985059100349588
+      },
+      "ego_blocked": {
+       "real": 0.032,
+       "wm": 0.048,
+       "bias": 0.016,
+       "mae": 0.016,
+       "corr": 0.863078054208372
+      },
+      "agv_waits": {
+       "real": 0.264,
+       "wm": 0.424,
+       "bias": 0.16,
+       "mae": 0.216,
+       "corr": 0.6871142947908551
+      },
+      "agv_trips": {
+       "real": 1.38,
+       "wm": 1.428,
+       "bias": 0.048,
+       "mae": 0.056,
+       "corr": 0.9419388647827031
+      },
+      "state_agree": 0.9378666666666665
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9950310559006211,
+      "pairwise_pairs": 805
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9846698113207547,
+      "pairwise_pairs": 848
+     },
+     "agv_waits": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8855218855218855,
+      "pairwise_pairs": 297
+     },
+     "agv_trips": {
+      "kendall_tau_means": 0.3333333333333333,
+      "best_real": "random",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.8901098901098901,
+      "pairwise_pairs": 91
+     }
+    }
+   },
+   "agent_true_others": {
+    "sec": 9.838630400015973,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.576,
+       "wm": 6.572,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9998176582595221
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.568,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.999482934438669
+      },
+      "agv_trips": {
+       "real": 1.392,
+       "wm": 1.392,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9964
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.116,
+       "wm": 2.112,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9985549652013216
+      },
+      "ego_blocked": {
+       "real": 0.56,
+       "wm": 0.564,
+       "bias": 0.004,
+       "mae": 0.052,
+       "corr": 0.9538475828623622
+      },
+      "agv_waits": {
+       "real": 0.532,
+       "wm": 0.54,
+       "bias": 0.008,
+       "mae": 0.008,
+       "corr": 0.9982095433113302
+      },
+      "agv_trips": {
+       "real": 1.324,
+       "wm": 1.324,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9925333333333334
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.956,
+       "wm": 1.956,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.004,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.24,
+       "wm": 1.24,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.356,
+       "wm": 1.356,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.998
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.08,
+       "wm": 2.08,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.032,
+       "wm": 0.044,
+       "bias": 0.012,
+       "mae": 0.012,
+       "corr": 0.8921129854175693
+      },
+      "agv_waits": {
+       "real": 0.264,
+       "wm": 0.264,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.38,
+       "wm": 1.38,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9965333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9975155279503105,
+      "pairwise_pairs": 805
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9988207547169812,
+      "pairwise_pairs": 848
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 297
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 91
+     }
+    }
+   },
+   "agent_true_ego": {
+    "sec": 10.068108099978417,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.052,
+       "wm": 0.052,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.576,
+       "wm": 6.58,
+       "bias": 0.004,
+       "mae": 0.036,
+       "corr": 0.9976281839051638
+      },
+      "agv_waits": {
+       "real": 0.564,
+       "wm": 0.6,
+       "bias": 0.036,
+       "mae": 0.164,
+       "corr": 0.9445629950404762
+      },
+      "agv_trips": {
+       "real": 1.392,
+       "wm": 1.432,
+       "bias": 0.04,
+       "mae": 0.072,
+       "corr": 0.9310929194102463
+      },
+      "state_agree": 0.9415999999999999
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.116,
+       "wm": 2.096,
+       "bias": -0.02,
+       "mae": 0.02,
+       "corr": 0.9900010317298243
+      },
+      "ego_blocked": {
+       "real": 0.56,
+       "wm": 0.66,
+       "bias": 0.1,
+       "mae": 0.236,
+       "corr": 0.7941700953737252
+      },
+      "agv_waits": {
+       "real": 0.532,
+       "wm": 0.728,
+       "bias": 0.196,
+       "mae": 0.404,
+       "corr": 0.6963669580573996
+      },
+      "agv_trips": {
+       "real": 1.324,
+       "wm": 1.38,
+       "bias": 0.056,
+       "mae": 0.08,
+       "corr": 0.9206167324657583
+      },
+      "state_agree": 0.9116000000000001
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 1.956,
+       "wm": 1.948,
+       "bias": -0.008,
+       "mae": 0.008,
+       "corr": 0.9940595299315118
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.24,
+       "wm": 1.532,
+       "bias": 0.292,
+       "mae": 0.292,
+       "corr": 0.9080174356463663
+      },
+      "agv_trips": {
+       "real": 1.356,
+       "wm": 1.384,
+       "bias": 0.028,
+       "mae": 0.06,
+       "corr": 0.9496212889696514
+      },
+      "state_agree": 0.9497333333333333
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.08,
+       "wm": 2.072,
+       "bias": -0.008,
+       "mae": 0.008,
+       "corr": 0.9941530027085602
+      },
+      "ego_blocked": {
+       "real": 0.032,
+       "wm": 0.072,
+       "bias": 0.04,
+       "mae": 0.04,
+       "corr": 0.566436360777523
+      },
+      "agv_waits": {
+       "real": 0.264,
+       "wm": 0.356,
+       "bias": 0.092,
+       "mae": 0.156,
+       "corr": 0.828183626945131
+      },
+      "agv_trips": {
+       "real": 1.38,
+       "wm": 1.42,
+       "bias": 0.04,
+       "mae": 0.048,
+       "corr": 0.9562825332697211
+      },
+      "state_agree": 0.938
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "greedy",
+      "best_wm": "greedy",
+      "pairwise_episode_agree": 0.9888198757763975,
+      "pairwise_pairs": 805
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9811320754716981,
+      "pairwise_pairs": 848
+     },
+     "agv_waits": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8619528619528619,
+      "pairwise_pairs": 297
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.9120879120879121,
+      "pairwise_pairs": 91
+     }
+    }
+   }
+  },
+  "4": {
+   "agent": {
+    "sec": 8.192097800085321,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.048,
+       "wm": 0.044,
+       "bias": -0.004,
+       "mae": 0.004,
+       "corr": 0.9554220226073555
+      },
+      "ego_blocked": {
+       "real": 6.464,
+       "wm": 6.492,
+       "bias": 0.028,
+       "mae": 0.18,
+       "corr": 0.9810108609842365
+      },
+      "agv_waits": {
+       "real": 0.384,
+       "wm": 0.944,
+       "bias": 0.56,
+       "mae": 0.68,
+       "corr": 0.6607676119088285
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.588,
+       "bias": 0.116,
+       "mae": 0.228,
+       "corr": 0.8847060379591475
+      },
+      "state_agree": 0.8341333333333333
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.244,
+       "wm": 2.184,
+       "bias": -0.06,
+       "mae": 0.076,
+       "corr": 0.9613829443579934
+      },
+      "ego_blocked": {
+       "real": 0.584,
+       "wm": 0.992,
+       "bias": 0.408,
+       "mae": 0.568,
+       "corr": 0.6622221315320216
+      },
+      "agv_waits": {
+       "real": 0.504,
+       "wm": 1.088,
+       "bias": 0.584,
+       "mae": 0.744,
+       "corr": 0.5948866094391451
+      },
+      "agv_trips": {
+       "real": 1.46,
+       "wm": 1.632,
+       "bias": 0.172,
+       "mae": 0.268,
+       "corr": 0.8775399286533413
+      },
+      "state_agree": 0.7990666666666666
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.104,
+       "wm": 2.06,
+       "bias": -0.044,
+       "mae": 0.068,
+       "corr": 0.9708796514714514
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.236,
+       "bias": 0.236,
+       "mae": 0.236,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.696,
+       "wm": 2.184,
+       "bias": 0.488,
+       "mae": 0.728,
+       "corr": 0.9178361226360932
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.568,
+       "bias": 0.144,
+       "mae": 0.256,
+       "corr": 0.8892339852079109
+      },
+      "state_agree": 0.8261333333333334
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.248,
+       "wm": 2.196,
+       "bias": -0.052,
+       "mae": 0.06,
+       "corr": 0.9657918550005244
+      },
+      "ego_blocked": {
+       "real": 0.048,
+       "wm": 0.344,
+       "bias": 0.296,
+       "mae": 0.32,
+       "corr": 0.4969785162953605
+      },
+      "agv_waits": {
+       "real": 0.18,
+       "wm": 0.688,
+       "bias": 0.508,
+       "mae": 0.532,
+       "corr": 0.32079982052003914
+      },
+      "agv_trips": {
+       "real": 1.532,
+       "wm": 1.672,
+       "bias": 0.14,
+       "mae": 0.268,
+       "corr": 0.8669399105624059
+      },
+      "state_agree": 0.8261333333333333
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.9786700125470514,
+      "pairwise_pairs": 797
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.96415770609319,
+      "pairwise_pairs": 837
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8315018315018315,
+      "pairwise_pairs": 273
+     },
+     "agv_trips": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.7256637168141593,
+      "pairwise_pairs": 113
+     }
+    }
+   },
+   "agent_true_others": {
+    "sec": 9.861567500047386,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.048,
+       "wm": 0.048,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.464,
+       "wm": 6.468,
+       "bias": 0.004,
+       "mae": 0.004,
+       "corr": 0.9997847972080152
+      },
+      "agv_waits": {
+       "real": 0.384,
+       "wm": 0.384,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.472,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9989333333333333
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.244,
+       "wm": 2.244,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "ego_blocked": {
+       "real": 0.584,
+       "wm": 0.564,
+       "bias": -0.02,
+       "mae": 0.02,
+       "corr": 0.9895911111689084
+      },
+      "agv_waits": {
+       "real": 0.504,
+       "wm": 0.504,
+       "bias": 0.0,
+       "mae": 0.008,
+       "corr": 0.9984325910904231
+      },
+      "agv_trips": {
+       "real": 1.46,
+       "wm": 1.46,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 0.9955999999999999
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.104,
+       "wm": 2.104,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.696,
+       "wm": 1.696,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.424,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999998
+      },
+      "state_agree": 1.0
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.248,
+       "wm": 2.248,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "ego_blocked": {
+       "real": 0.048,
+       "wm": 0.048,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_waits": {
+       "real": 0.18,
+       "wm": 0.18,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "agv_trips": {
+       "real": 1.532,
+       "wm": 1.532,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 1.0
+      },
+      "state_agree": 1.0
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 797
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 837
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.9926739926739927,
+      "pairwise_pairs": 273
+     },
+     "agv_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 1.0,
+      "pairwise_pairs": 113
+     }
+    }
+   },
+   "agent_true_ego": {
+    "sec": 9.679390299948864,
+    "episodes": 250,
+    "policy": {
+     "random": {
+      "ego_trips": {
+       "real": 0.048,
+       "wm": 0.048,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": 0.9999999999999999
+      },
+      "ego_blocked": {
+       "real": 6.464,
+       "wm": 6.4,
+       "bias": -0.064,
+       "mae": 0.072,
+       "corr": 0.9911750639612525
+      },
+      "agv_waits": {
+       "real": 0.384,
+       "wm": 0.76,
+       "bias": 0.376,
+       "mae": 0.504,
+       "corr": 0.7310840574823972
+      },
+      "agv_trips": {
+       "real": 1.472,
+       "wm": 1.632,
+       "bias": 0.16,
+       "mae": 0.224,
+       "corr": 0.8963754951584164
+      },
+      "state_agree": 0.8434666666666666
+     },
+     "greedy": {
+      "ego_trips": {
+       "real": 2.244,
+       "wm": 2.228,
+       "bias": -0.016,
+       "mae": 0.032,
+       "corr": 0.9867841367062844
+      },
+      "ego_blocked": {
+       "real": 0.584,
+       "wm": 0.944,
+       "bias": 0.36,
+       "mae": 0.48,
+       "corr": 0.7304065011642747
+      },
+      "agv_waits": {
+       "real": 0.504,
+       "wm": 1.196,
+       "bias": 0.692,
+       "mae": 0.828,
+       "corr": 0.662106835382932
+      },
+      "agv_trips": {
+       "real": 1.46,
+       "wm": 1.572,
+       "bias": 0.112,
+       "mae": 0.208,
+       "corr": 0.8959299550068048
+      },
+      "state_agree": 0.8241333333333333
+     },
+     "yield": {
+      "ego_trips": {
+       "real": 2.104,
+       "wm": 2.108,
+       "bias": 0.004,
+       "mae": 0.012,
+       "corr": 0.9964945724741311
+      },
+      "ego_blocked": {
+       "real": 0.0,
+       "wm": 0.0,
+       "bias": 0.0,
+       "mae": 0.0,
+       "corr": NaN
+      },
+      "agv_waits": {
+       "real": 1.696,
+       "wm": 2.116,
+       "bias": 0.42,
+       "mae": 0.66,
+       "corr": 0.9220713013788416
+      },
+      "agv_trips": {
+       "real": 1.424,
+       "wm": 1.528,
+       "bias": 0.104,
+       "mae": 0.208,
+       "corr": 0.9075349473910069
+      },
+      "state_agree": 0.8494666666666667
+     },
+     "detour": {
+      "ego_trips": {
+       "real": 2.248,
+       "wm": 2.244,
+       "bias": -0.004,
+       "mae": 0.02,
+       "corr": 0.9903487635669301
+      },
+      "ego_blocked": {
+       "real": 0.048,
+       "wm": 0.144,
+       "bias": 0.096,
+       "mae": 0.128,
+       "corr": 0.6388428885933345
+      },
+      "agv_waits": {
+       "real": 0.18,
+       "wm": 0.716,
+       "bias": 0.536,
+       "mae": 0.568,
+       "corr": 0.2826889716263411
+      },
+      "agv_trips": {
+       "real": 1.532,
+       "wm": 1.612,
+       "bias": 0.08,
+       "mae": 0.2,
+       "corr": 0.9027240349638697
+      },
+      "state_agree": 0.8453333333333334
+     }
+    },
+    "ranking": {
+     "ego_trips": {
+      "kendall_tau_means": 1.0,
+      "best_real": "detour",
+      "best_wm": "detour",
+      "pairwise_episode_agree": 0.9824341279799247,
+      "pairwise_pairs": 797
+     },
+     "ego_blocked": {
+      "kendall_tau_means": 1.0,
+      "best_real": "random",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.977299880525687,
+      "pairwise_pairs": 837
+     },
+     "agv_waits": {
+      "kendall_tau_means": 1.0,
+      "best_real": "yield",
+      "best_wm": "yield",
+      "pairwise_episode_agree": 0.8278388278388278,
+      "pairwise_pairs": 273
+     },
+     "agv_trips": {
+      "kendall_tau_means": 0.6666666666666666,
+      "best_real": "detour",
+      "best_wm": "random",
+      "pairwise_episode_agree": 0.6637168141592921,
+      "pairwise_pairs": 113
+     }
+    }
+   }
+  }
+ }
+}

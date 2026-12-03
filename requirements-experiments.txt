@@ -1,0 +1,4 @@
+# 학습·평가 실험 재현(run_warehouse.py, run_policy_eval.py, analysis_*.py)
+-r requirements.txt
+torch>=2.11       # 확인: 2.11.0 (CUDA 12.8)
+matplotlib>=3.9   # 확인: 3.11.0

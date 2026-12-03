@@ -1,0 +1,27 @@
+[
+ {
+  "seed": 0,
+  "model": "agent",
+  "rollouts": 5250,
+  "never_wrong": 1753,
+  "onset_mean_step": 4.7706605661995996,
+  "onset_interaction": 1599,
+  "onset_arrive_only": 490,
+  "onset_static_only": 261,
+  "onset_none": 1147,
+  "base_rate_interaction": 0.1851047619047619,
+  "base_rate_none": 0.543295238095238,
+  "onset_hist": [
+   720,
+   446,
+   328,
+   293,
+   276,
+   275,
+   276,
+   288,
+   301,
+   294
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+seed,model,data_sec,data_cached,train_sec,eval_sec,num_rollouts,num_params
+0,agent,0.0,True,14316.623899900005,0.0925077999709174,5250,1199110

@@ -1,0 +1,208 @@
+{
+ "results\\whr_agv2": {
+  "dup": {
+   "0": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "1": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "2": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "3": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "4": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   }
+  },
+  "seeds_1to4": {
+   "agent_h1": {
+    "seeds1to4": 0.9974,
+    "all": 0.9976
+   },
+   "agent_h10": {
+    "seeds1to4": 0.9742,
+    "all": 0.9766
+   },
+   "copy_h1": {
+    "seeds1to4": 0.0114,
+    "all": 0.0107
+   },
+   "copy_h10": {
+    "seeds1to4": 0.0015,
+    "all": 0.0017
+   },
+   "freeflow_h1": {
+    "seeds1to4": 0.972,
+    "all": 0.9731
+   },
+   "freeflow_h10": {
+    "seeds1to4": 0.9131,
+    "all": 0.9146
+   }
+  },
+  "base_rate_interaction": 0.0303047619047619
+ },
+ "results\\whr_agv4": {
+  "dup": {
+   "0": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "1": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "2": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "3": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "4": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   }
+  },
+  "seeds_1to4": {
+   "agent_h1": {
+    "seeds1to4": 0.9111,
+    "all": 0.9144
+   },
+   "agent_h10": {
+    "seeds1to4": 0.5615,
+    "all": 0.562
+   },
+   "copy_h1": {
+    "seeds1to4": 0.0001,
+    "all": 0.0001
+   },
+   "copy_h10": {
+    "seeds1to4": 0.0,
+    "all": 0.0
+   },
+   "freeflow_h1": {
+    "seeds1to4": 0.8232,
+    "all": 0.8253
+   },
+   "freeflow_h10": {
+    "seeds1to4": 0.4942,
+    "all": 0.4986
+   },
+   "mlp_h1": {
+    "seeds1to4": 0.8471,
+    "all": 0.848
+   },
+   "mlp_h10": {
+    "seeds1to4": 0.0444,
+    "all": 0.0456
+   }
+  },
+  "base_rate_interaction": 0.19327619047619043
+ },
+ "results\\whr_agv6": {
+  "dup": {
+   "0": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "1": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "2": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "3": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   },
+   "4": {
+    "train_test_episode": 0,
+    "train_valid_episode": 0,
+    "train_test_initial_state": 0,
+    "test_unique": 250,
+    "cached": true
+   }
+  },
+  "seeds_1to4": {
+   "agent_h1": {
+    "seeds1to4": 0.7863,
+    "all": 0.789
+   },
+   "agent_h10": {
+    "seeds1to4": 0.2155,
+    "all": 0.2227
+   },
+   "copy_h1": {
+    "seeds1to4": 0.0,
+    "all": 0.0
+   },
+   "copy_h10": {
+    "seeds1to4": 0.0,
+    "all": 0.0
+   },
+   "freeflow_h1": {
+    "seeds1to4": 0.6154,
+    "all": 0.6192
+   },
+   "freeflow_h10": {
+    "seeds1to4": 0.1709,
+    "all": 0.173
+   }
+  },
+  "base_rate_interaction": 0.4178895238095239
+ }
+}

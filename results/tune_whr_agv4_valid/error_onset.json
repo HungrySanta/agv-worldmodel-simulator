@@ -1,0 +1,102 @@
+[
+ {
+  "seed": 0,
+  "model": "copy",
+  "rollouts": 5250,
+  "never_wrong": 0,
+  "onset_mean_step": 1.0,
+  "onset_interaction": 968,
+  "onset_arrive_only": 522,
+  "onset_static_only": 841,
+  "onset_none": 2919,
+  "base_rate_interaction": 0.20885714285714285,
+  "base_rate_none": 0.5227619047619048,
+  "onset_hist": [
+   5250,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "seed": 0,
+  "model": "freeflow",
+  "rollouts": 5250,
+  "never_wrong": 2520,
+  "onset_mean_step": 3.6534798534798534,
+  "onset_interaction": 2730,
+  "onset_arrive_only": 0,
+  "onset_static_only": 0,
+  "onset_none": 0,
+  "base_rate_interaction": 0.20885714285714285,
+  "base_rate_none": 0.5227619047619048,
+  "onset_hist": [
+   967,
+   375,
+   262,
+   213,
+   192,
+   164,
+   159,
+   142,
+   134,
+   122
+  ]
+ },
+ {
+  "seed": 0,
+  "model": "mlp",
+  "rollouts": 5250,
+  "never_wrong": 176,
+  "onset_mean_step": 4.5102483247930625,
+  "onset_interaction": 1799,
+  "onset_arrive_only": 760,
+  "onset_static_only": 578,
+  "onset_none": 1937,
+  "base_rate_interaction": 0.20885714285714285,
+  "base_rate_none": 0.5227619047619048,
+  "onset_hist": [
+   811,
+   628,
+   573,
+   574,
+   613,
+   633,
+   499,
+   369,
+   245,
+   129
+  ]
+ },
+ {
+  "seed": 0,
+  "model": "agent",
+  "rollouts": 5250,
+  "never_wrong": 2586,
+  "onset_mean_step": 4.568693693693693,
+  "onset_interaction": 1614,
+  "onset_arrive_only": 180,
+  "onset_static_only": 195,
+  "onset_none": 675,
+  "base_rate_interaction": 0.20885714285714285,
+  "base_rate_none": 0.5227619047619048,
+  "onset_hist": [
+   472,
+   418,
+   316,
+   250,
+   235,
+   211,
+   194,
+   187,
+   190,
+   191
+  ]
+ }
+]

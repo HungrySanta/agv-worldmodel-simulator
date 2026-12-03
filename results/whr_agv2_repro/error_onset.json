@@ -1,0 +1,77 @@
+[
+ {
+  "seed": 0,
+  "model": "copy",
+  "rollouts": 5250,
+  "never_wrong": 0,
+  "onset_mean_step": 1.0112380952380953,
+  "onset_interaction": 103,
+  "onset_arrive_only": 232,
+  "onset_static_only": 1067,
+  "onset_none": 3848,
+  "base_rate_interaction": 0.024533333333333334,
+  "base_rate_none": 0.7289904761904762,
+  "onset_hist": [
+   5208,
+   28,
+   11,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "seed": 0,
+  "model": "freeflow",
+  "rollouts": 5250,
+  "never_wrong": 4822,
+  "onset_mean_step": 4.147196261682243,
+  "onset_interaction": 428,
+  "onset_arrive_only": 0,
+  "onset_static_only": 0,
+  "onset_none": 0,
+  "base_rate_interaction": 0.024533333333333334,
+  "base_rate_none": 0.7289904761904762,
+  "onset_hist": [
+   118,
+   59,
+   40,
+   36,
+   34,
+   33,
+   30,
+   29,
+   25,
+   24
+  ]
+ },
+ {
+  "seed": 0,
+  "model": "agent",
+  "rollouts": 5250,
+  "never_wrong": 5173,
+  "onset_mean_step": 5.3896103896103895,
+  "onset_interaction": 51,
+  "onset_arrive_only": 11,
+  "onset_static_only": 0,
+  "onset_none": 15,
+  "base_rate_interaction": 0.024533333333333334,
+  "base_rate_none": 0.7289904761904762,
+  "onset_hist": [
+   10,
+   8,
+   5,
+   8,
+   8,
+   9,
+   8,
+   6,
+   6,
+   9
+  ]
+ }
+]

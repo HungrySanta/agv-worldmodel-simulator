@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/cache/
+*.pt
+build/
+dist/
+*.spec

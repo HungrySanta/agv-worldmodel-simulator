@@ -1,0 +1,59 @@
+{
+  "run_name": "whr_agv2_repro",
+  "env": {
+    "grid_size": 12,
+    "num_agvs": 2,
+    "dwell": 2,
+    "rotation": true,
+    "slow_loaded": true
+  },
+  "data": {
+    "train_episodes": 100000,
+    "valid_episodes": 250,
+    "test_episodes": 250,
+    "episode_length": 30
+  },
+  "model": {
+    "names": [
+      "copy",
+      "freeflow",
+      "agent"
+    ],
+    "hidden_sizes": [
+      512,
+      512,
+      512
+    ],
+    "predict_delta": true,
+    "grid_features": true,
+    "goal_features": true,
+    "clamp_output": true
+  },
+  "train": {
+    "epochs": 40,
+    "batch_size": 256,
+    "lr": 0.001,
+    "device": "cuda"
+  },
+  "eval": {
+    "horizons": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "start_stride": 1
+  },
+  "seeds": [
+    0
+  ],
+  "agent_model": {
+    "hidden_sizes": [
+      512,
+      512,
+      512
+    ],
+    "clamp_output": true
+  },
+  "eval_split": "test"
+}

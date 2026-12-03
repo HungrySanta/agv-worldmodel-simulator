@@ -1,0 +1,13 @@
+seed,model,case,count,acc
+0,agent,ego_moved,1483,0.987862440997977
+0,agent,ego_stay_action,1056,1.0
+0,agent,ego_blocked_static,1158,0.9991364421416234
+0,agent,ego_blocked_agv,200,0.825
+0,agent,ego_turn,1353,0.9933481152993349
+0,agent,agv_forward,12495,0.9672669067627051
+0,agent,agv_wait,2115,0.5943262411347517
+0,agent,agv_backoff,471,0.044585987261146494
+0,agent,agv_arrive,972,0.918724279835391
+0,agent,agv_turn,3211,0.9582684521955777
+0,agent,agv_load,1798,1.0
+0,agent,agv_prep,6160,0.9813311688311688
